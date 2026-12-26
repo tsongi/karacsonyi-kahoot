@@ -1,0 +1,788 @@
+{
+  "title": "Karácsonyi Nagy Kvíz 🎄",
+  "subtitle": "11 játékos × 3 ajándék = Garantált 33 ajándék!",
+  "sources": [
+    {
+      "url": "https://create.kahoot.it/details/6ce69670-0c5c-40a3-904c-befd82b25c44?drawer=",
+      "note": "A magyar népmese napja (M.Kati, 21 kérdés) – 6 szöveges népmesei kérdés beépítve és ünnepi köntösbe ültetve."
+    },
+    {
+      "url": "https://create.kahoot.it/details/c0bc39ee-86fc-4300-8b89-586ede50decf?drawer=",
+      "note": "Magyar kutyafajták (Mariann_Toth, 9 képes kérdés) – 4 kép nélküli, találós kérdéssé alakított hungarikum-kérdés beépítve."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Gasztro",
+      "emoji": "🍬",
+      "question": "Körülbelül hány tonna szaloncukor fogy el Magyarországon évente?",
+      "options": [
+        "800 tonna",
+        "3500 tonna",
+        "1500 tonna",
+        "7000 tonna"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "Ez nagyjából 3,5 millió kiló – vagyis családonként átlagosan közel 1 kg szaloncukor csillog a fán és fogy el januárig!"
+    },
+    {
+      "id": 2,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Gasztro",
+      "emoji": "🍓",
+      "question": "Melyik a magyarok évtizedek óta legnépszerűbb szaloncukor-íze?",
+      "options": [
+        "Marcipános",
+        "Kókuszos",
+        "Zselés",
+        "Vajkaramellás"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "Bár a sós karamellától a pálinkásig minden kapható, a jó öreg zselés szaloncukor máig a piac közel kétharmadát viszi."
+    },
+    {
+      "id": 3,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Gasztro",
+      "emoji": "🥧",
+      "question": "A Magyar Élelmiszerkönyv szerint min. hány % töltelék kell a bejglibe?",
+      "options": [
+        "40%",
+        "25%",
+        "55%",
+        "65%"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "Ha kevesebb mint 40% töltelék van benne, hivatalosan nem hívhatják bejglinek – legfeljebb csak tekercsnek!"
+    },
+    {
+      "id": 4,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Népmese",
+      "emoji": "🥐",
+      "question": "Milyen útravalóval indul útnak a hős a magyar népmesékben?",
+      "options": [
+        "Diós kalács",
+        "Sajtos pogácsa",
+        "Mézeskalács",
+        "Hamuba sült pogácsa"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "A magyar népmesei hagyomány egyik legkedvesebb motívuma: kicsi batyuban mindig hamuba sült pogácsa várja a legényt."
+    },
+    {
+      "id": 5,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Népmese",
+      "emoji": "🎶",
+      "question": "Melyik zenekar szerezte a Magyar népmesék rajzfilmsorozat zenéjét?",
+      "options": [
+        "Kolompos",
+        "Kaláka",
+        "Ghymes",
+        "Muzsikás"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "A Kaláka dallamai nélkül elképzelhetetlen a sorozat – sok család számára ez a zene éppoly nosztalgikus, mint a karácsonyfa illata!"
+    },
+    {
+      "id": 6,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Gasztro",
+      "emoji": "🐟",
+      "question": "Mivel tálalják hagyományosan a bajai halászlét?",
+      "options": [
+        "Galuskával",
+        "Tarhonyával",
+        "Gyufatésztával",
+        "Burgonyagombóccal"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "A szegedi és bajai halászlévita örök családi klasszikus: Baján egy fazékban fő, és vékonyra vágott gyufatészta jár bele!"
+    },
+    {
+      "id": 7,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Magyar kincs",
+      "emoji": "🐕",
+      "question": "Hány őshonos magyar kutyafajta szerepel hivatalosan hungarikumként?",
+      "options": [
+        "9",
+        "5",
+        "7",
+        "12"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "Mind a 9 fajta (puli, pumi, mudi, komondor, kuvasz, kétféle vizsla, erdélyi kopó, magyar agár) együtt hungarikum!"
+    },
+    {
+      "id": 8,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Hagyomány",
+      "emoji": "🪑",
+      "question": "Melyik eseményre kellett elkészülnie a legendás Luca-székének?",
+      "options": [
+        "Mikulás-estére",
+        "Szilveszter éjfélre",
+        "Vízkeresztre",
+        "Éjféli misére (dec. 24.)"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "Luca napjától (dec. 13.) minden nap csak egy apró lépést szabadott rajta dolgozni – innen a mondás: lassan készül, mint a Luca széke."
+    },
+    {
+      "id": 9,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Hagyomány",
+      "emoji": "🕯️",
+      "question": "Milyen színű a hagyományos adventi koszorú „öröm gyertyája” (3. vasárnap)?",
+      "options": [
+        "Lila",
+        "Arany",
+        "Rózsaszín",
+        "Piros"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "A három lila bűnbánati gyertya mellett a harmadik vasárnapé rózsaszín – jelezve, hogy már nagyon közel a karácsony!"
+    },
+    {
+      "id": 10,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Történelem",
+      "emoji": "🏛️",
+      "question": "Honnan kapta a nevét a szaloncukor?",
+      "options": [
+        "A csomagolás csillogásáról",
+        "A fogadószobáról (szalon)",
+        "Egy cukrászdinasztiáról",
+        "A bécsi császári udvarról"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "A 19. században a karácsonyfát a díszes fogadószobában, vagyis a szalonban állították fel, ott kínálták a papírba csomagolt cukrot is."
+    },
+    {
+      "id": 11,
+      "act": 1,
+      "actTitle": "1. Felvonás: Magyar Karácsonyi Klasszikusok & Hagyományok",
+      "category": "Magyar kincs",
+      "emoji": "🐾",
+      "question": "Melyik hatalmas, fehér, zsinóros szőrű magyar kutya őrzi a nyájat?",
+      "options": [
+        "Komondor",
+        "Puli",
+        "Mudi",
+        "Erdélyi kopó"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "A komondor ikonikus fehér „raszta” bundája nemcsak viccesen néz ki: egyben igazi páncél a farkasok ellen és tökéletes álca a juhok közt!"
+    },
+    {
+      "id": 12,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Film",
+      "emoji": "🏠",
+      "question": "Hová utazik a McCallister család a Reszkessetek, betörők! első részében?",
+      "options": [
+        "Londonba",
+        "Rómába",
+        "Párizsba",
+        "Bécsbe"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "Mindenki Párizsba repült – kivéve Kevint, aki otthon maradt, sajtos pizzát rendelt és két betörőt is alaposan megleckéztetett!"
+    },
+    {
+      "id": 13,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Film",
+      "emoji": "🦹",
+      "question": "Mi Harry és Marv büszke betörőbeceneve a Reszkessetek, betörők! 1-ben?",
+      "options": [
+        "Vizes banditák",
+        "Ragadós banditák",
+        "Hóember banda",
+        "Éjszakai rókák"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "Az első részben Marv minden kirabolt házban elzárás nélkül hagyta a csapot – a „Ragadós banditák” csak a New York-i folytatásban jöttek!"
+    },
+    {
+      "id": 14,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Zene",
+      "emoji": "🎤",
+      "question": "Melyik évben jelent meg Mariah Carey „All I Want for Christmas Is You” dala?",
+      "options": [
+        "1989",
+        "1994",
+        "1999",
+        "2003"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "Több mint három évtizede minden novemberben újra beindul a dal – és máig az egyik legtöbbet játszott ünnepi sláger a világon!"
+    },
+    {
+      "id": 15,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Zene",
+      "emoji": "🔔",
+      "question": "Eredetileg melyik ünnepre írták a „Jingle Bells” dalt 1857-ben?",
+      "options": [
+        "Újévre",
+        "Húsvétra",
+        "Mikulásra",
+        "Hálaadásra"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "James Lord Pierpont eredetileg „One Horse Open Sleigh” címmel egy vidám őszi-téli szánversenyről írta, sőt az első űrben eljátszott dal is lett!"
+    },
+    {
+      "id": 16,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Zene",
+      "emoji": "💿",
+      "question": "Melyik zenekar adta elő a legendás „Last Christmas” című dalt 1984-ben?",
+      "options": [
+        "Wham!",
+        "Modern Talking",
+        "ABBA",
+        "Duran Duran"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "George Michael állítólag a szülei nappalijában, alig egy óra alatt írta meg a slágert – ma pedig már külön „Whamageddon” társasjáték épül rá!"
+    },
+    {
+      "id": 17,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Világszokás",
+      "emoji": "🍗",
+      "question": "Melyik étteremből rendel sok japán család karácsonyi vacsorát?",
+      "options": [
+        "McDonald's",
+        "Pizza Hut",
+        "Subway",
+        "KFC"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "Egy 1974-es zseniális reklámkampány miatt Japánban sokan már hetekkel korábban előrendelik a karácsonyi KFC-vödröt!"
+    },
+    {
+      "id": 18,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Zene",
+      "emoji": "🎼",
+      "question": "Melyik országban hangzott el először a „Csendes éj” 1818-ban?",
+      "options": [
+        "Németországban",
+        "Ausztriában",
+        "Svájcban",
+        "Lengyelországban"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "Oberndorfban romlott el a templom orgonája, ezért gitárral kísérve énekelték el először a dalt 1818 szentestéjén!"
+    },
+    {
+      "id": 19,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Film",
+      "emoji": "🎬",
+      "question": "Ki játssza a táncoló brit miniszterelnököt az Igazából szerelemben?",
+      "options": [
+        "Colin Firth",
+        "Liam Neeson",
+        "Hugh Grant",
+        "Rowan Atkinson"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "Hugh Grant eleinte kifejezetten félt a híres Downing Street-i táncjelenettől – végül ez lett a film egyik legemlékezetesebb pillanata!"
+    },
+    {
+      "id": 20,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Film",
+      "emoji": "💚",
+      "question": "Hányszorosára nő a Grincs szíve a történet végén?",
+      "options": [
+        "Kétszeresére",
+        "Ötszörösére",
+        "Tízszeresére",
+        "Háromszorosára"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "Dr. Seuss klasszikusa szerint Kifalva éneke hallatán a Grincs apró szíve azonnal háromszorosára nőtt – egy kis szeretet tényleg csodákra képes."
+    },
+    {
+      "id": 21,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Világszokás",
+      "emoji": "🎅",
+      "question": "Melyik cég 1930-as reklámjai tették világhírűvé a piros ruhás Mikulást?",
+      "options": [
+        "Coca-Cola",
+        "Haribo",
+        "Milka",
+        "LEGO"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "Bár piros Mikulás korábban is létezett, Haddon Sundblom mosolygós festményei 1931-től egységesítették a ma ismert Télapó-képet."
+    },
+    {
+      "id": 22,
+      "act": 2,
+      "actTitle": "2. Felvonás: Ünnepi Filmek, Zenék & Világszokások",
+      "category": "Világszokás",
+      "emoji": "🪵",
+      "question": "Hogyan hívják a katalán karácsonyi „ajándékpottyantó” fahasábot?",
+      "options": [
+        "Palo Feliz",
+        "El Gordo",
+        "Caga Tió",
+        "Bûche de Noël"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "A gyerekek decemberben takaróval betakarják és „etetik” a mosolygó fahasábot, karácsonykor pedig vidám énekkel ütögetik, hogy ajándékot adjon!"
+    },
+    {
+      "id": 23,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Népmese",
+      "emoji": "🐓",
+      "question": "Folytasd a híres kakasszót: „Kukurikú, török császár, …”",
+      "options": [
+        "…add vissza a gyémánt félkrajcáromat!",
+        "…hozd vissza az arany tojásomat!",
+        "…add vissza a néném pénzét!",
+        "…nyisd ki a kincseskamrádat!"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "A kiskakas gyémánt félkrajcárját mindenki kívülről fújja – igazi magyar népmesei örökzöld!"
+    },
+    {
+      "id": 24,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Népmese",
+      "emoji": "🐷",
+      "question": "Egészítsd ki a népmesei kiáltást: „Forró vizet a …”",
+      "options": [
+        "…mamlaszra!",
+        "…farkasra!",
+        "…kopaszra!",
+        "…csomagra!"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "A kismalac és a farkasok című meséből származik – a legalul álló kopasz farkas azonnal megugrik tőle!"
+    },
+    {
+      "id": 25,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Meglepetés",
+      "emoji": "🦌",
+      "question": "Hol tűnt fel először Rudolf, a piros orrú rénszarvas 1939-ben?",
+      "options": [
+        "Egy Disney-filmben",
+        "Egy áruház füzetében",
+        "Egy opera nyitányában",
+        "Egy csokoládé reklámban"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "Robert L. May egy chicagói áruházlánc ingyenes karácsonyi kifestőfüzetébe írta Rudolf történetét – és milliók szerettek bele rögtön!"
+    },
+    {
+      "id": 26,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Történelem",
+      "emoji": "🌲",
+      "question": "Melyik országból terjedt el a feldíszített fenyőfa szokása Európában?",
+      "options": [
+        "Franciaországból",
+        "Svédországból",
+        "Olaszországból",
+        "Németországból"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "A 16. századi német nyelvterületről indult a mai karácsonyfa hagyománya, innen hódította meg a királyi udvarokat és az egész világot."
+    },
+    {
+      "id": 27,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Magyar kincs",
+      "emoji": "🐶",
+      "question": "Melyik fürge, közepes termetű, zsinóros szőrű magyar terelőkutya?",
+      "options": [
+        "Puli",
+        "Kuvasz",
+        "Magyar agár",
+        "Pumi"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "A pulit külföldön sokszor tréfásan „sétáló felmosófejnek” becézik – pedig elképesztően okos és gyors terelő!"
+    },
+    {
+      "id": 28,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Gasztro",
+      "emoji": "🍲",
+      "question": "Mit jelképez a néphit szerint az ünnepi asztalon a mák és a lencse?",
+      "options": [
+        "Hosszú utazást",
+        "Jó időt tavaszra",
+        "Bőséget és pénzt",
+        "Gyors házasságot"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "Minél több apró szem van a tányérodon (mákos bejgli, mákos guba vagy szilveszteri lencse), annál gazdagabb esztendőre számíthatsz!"
+    },
+    {
+      "id": 29,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Magyar kincs",
+      "emoji": "⚡",
+      "question": "Melyik a leggyorsabb őshonos magyar kutyafajta?",
+      "options": [
+        "Mudi",
+        "Kuvasz",
+        "Erdélyi kopó",
+        "Magyar agár"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "A magyar agár akár 60–65 km/órás sebességgel is képes vágtázni – egy valódi bundás Forma–1-es!"
+    },
+    {
+      "id": 30,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Meglepetés",
+      "emoji": "🛷",
+      "question": "Hány rénszarvas húzza a Mikulás szánját Rudolffal együtt?",
+      "options": [
+        "6",
+        "9",
+        "8",
+        "12"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "Eredetileg 8 rénszarvast neveztek meg az 1823-as versben – Rudolf 1939-es érkezésével lettek kilencen!"
+    },
+    {
+      "id": 31,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Tudomány",
+      "emoji": "❄️",
+      "question": "Mikor van az északi féltekén a téli napforduló (legrövidebb nappal)?",
+      "options": [
+        "December 6. körül",
+        "December 21. körül",
+        "December 31. körül",
+        "Január 6. körül"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "Jó hír az ünnepek alatt: december 21. után már minden egyes nappal egy picit hosszabb lesz a nappali világosság!"
+    },
+    {
+      "id": 32,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Hagyomány",
+      "emoji": "🌿",
+      "question": "Mit „kötelező” tenniük a hagyomány szerint, akik fagyöngy alá állnak?",
+      "options": [
+        "Csókolózni",
+        "Kívánni egyet",
+        "Énekelni egy sort",
+        "Ajándékot cserélni"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "A szokás Skandináviából és Angliából terjedt el – a fagyöngy alatt csattanó puszival szerencsét kívánnak egymásnak!"
+    },
+    {
+      "id": 33,
+      "act": 3,
+      "actTitle": "3. Felvonás: Karácsonyi Meglepetések & Finálé",
+      "category": "Népmese",
+      "emoji": "🪨",
+      "question": "A híres népmesében mi volt a ravasz katona kőlevesének „fő alapanyaga”?",
+      "options": [
+        "Káposzta",
+        "Krumpli",
+        "Zöldborsó",
+        "Egy kő"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "Csak egy sima kavics kellett a fazékba… aztán persze némi kolbász, szalonna és zöldség is belekerült, mire mindenki jóllakott!"
+    },
+    {
+      "id": 34,
+      "act": 4,
+      "actTitle": "Ráadás Kérdések",
+      "category": "Népmese",
+      "emoji": "👵",
+      "question": "Melyik a legismertebb magyar népmesei válasz egy udvarias köszönésre?",
+      "options": [
+        "Hogy ityeg a fityeg?",
+        "Szerencséd, hogy öreganyádnak szólítottál!",
+        "Mit keresel az erdőben?",
+        "Ülj le mellém enni!"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "Ha egy vándorlegény tisztelettudó volt az öregasszonnyal, szinte mindig jutalom, jó tanács vagy varázseszköz várt rá!"
+    },
+    {
+      "id": 35,
+      "act": 4,
+      "actTitle": "Ráadás Kérdések",
+      "category": "Magyar kincs",
+      "emoji": "🐕",
+      "question": "Melyik zsemleszínű magyar vadászkutya létezik rövid- és drótszőrű változatban?",
+      "options": [
+        "Magyar vizsla",
+        "Pumi",
+        "Komondor",
+        "Kuvasz"
+      ],
+      "correctIndex": 0,
+      "timeLimit": 20,
+      "funFact": "A vizsla hihetetlenül ragaszkodó családi kutya – nem véletlenül mondják róla, hogy igazi „tépőzáras” társ!"
+    },
+    {
+      "id": 36,
+      "act": 4,
+      "actTitle": "Ráadás Kérdések",
+      "category": "Kultúra",
+      "emoji": "🩰",
+      "question": "Ki szerezte „A diótörő” című világhírű karácsonyi balett zenéjét?",
+      "options": [
+        "Mozart",
+        "Beethoven",
+        "Csajkovszkij",
+        "Vivaldi"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "Az 1892-es bemutató után mára nincs december a Budapesti Operaházban – és a világ színházaiban – A diótörő nélkül!"
+    },
+    {
+      "id": 37,
+      "act": 4,
+      "actTitle": "Ráadás Kérdések",
+      "category": "Hagyomány",
+      "emoji": "📅",
+      "question": "Hagyományosan melyik ünnep napján (január 6.) bontják le a karácsonyfát?",
+      "options": [
+        "Piroska napján",
+        "Vízkeresztkor",
+        "Gyertyaszentelőkor",
+        "Pálfordulókor"
+      ],
+      "correctIndex": 1,
+      "timeLimit": 20,
+      "funFact": "Vízkeresztkor ér véget hivatalosan a karácsonyi ünnepkör, és egyúttal kezdetét veszi a farsangi szezon!"
+    },
+    {
+      "id": 38,
+      "act": 4,
+      "actTitle": "Ráadás Kérdések",
+      "category": "Történelem",
+      "emoji": "🎄",
+      "question": "Ki állította fel hagyományosan az első magyar karácsonyfát 1824-ben?",
+      "options": [
+        "Széchenyi István",
+        "Jókai Mór",
+        "Blaha Lujza",
+        "Brunszvik Teréz"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "Brunszvik Teréz grófnő (az első magyar óvodák alapítója) állított fát Martonvásáron – a szokás gyorsan meghódította a magyar családokat."
+    },
+    {
+      "id": 39,
+      "act": 4,
+      "actTitle": "Ráadás Kérdések",
+      "category": "Tudomány",
+      "emoji": "❄️",
+      "question": "Hány ága (szimmetriatengelye) van egy igazi hópehelykristálynak?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctIndex": 2,
+      "timeLimit": 20,
+      "funFact": "A vízmolekulák hidrogénkötései miatt a hópelyhek mindig hatszögletű szerkezetben kristályosodnak – még ha két egyforma nincs is!"
+    },
+    {
+      "id": 40,
+      "act": 4,
+      "actTitle": "Ráadás Kérdések",
+      "category": "Zene",
+      "emoji": "⭐",
+      "question": "Mi következik a dalban: „Mennyből az angyal lejött hozzátok…”?",
+      "options": [
+        "Angyalok, angyalok!",
+        "Gyerekek, gyerekek!",
+        "Emberek, emberek!",
+        "Pásztorok, pásztorok!"
+      ],
+      "correctIndex": 3,
+      "timeLimit": 20,
+      "funFact": "Szentmihályi Mihály több mint kétszáz éves karácsonyi éneke ma is szinte minden magyar családban felcsendül a fa alatt!"
+    }
+  ],
+  "bonusAwards": [
+    {
+      "id": "b1",
+      "title": "A Bejgli Főszakértője",
+      "emoji": "🥧",
+      "description": "Akár mákos, akár diós – egyetlen repedt szelet sem ússza meg előtted!"
+    },
+    {
+      "id": "b2",
+      "title": "A Leggyorsabb Szaloncukor-Tolvaj",
+      "emoji": "🍬",
+      "description": "Úgy tünteted el a zselést a fáról, hogy még az üres papír is a helyén marad!"
+    },
+    {
+      "id": "b3",
+      "title": "Az Üres Papír Visszahajtogatója",
+      "emoji": "🕵️",
+      "description": "Művészi szinten hagyod meg a díszpapírt a fenyőágon – mintha mi sem történt volna!"
+    },
+    {
+      "id": "b4",
+      "title": "A Halászlé-Király(nő)",
+      "emoji": "🐟",
+      "description": "Béketeremtő a bajai és szegedi tábor között – két tányér után biztosan!"
+    },
+    {
+      "id": "b5",
+      "title": "A Fényfüzér-Suttogó",
+      "emoji": "💡",
+      "description": "Képes lennél egyetlen perc alatt kibogozni a tavalyi gubancot káromkodás nélkül!"
+    },
+    {
+      "id": "b6",
+      "title": "A Reszkessetek, betörők! Főmérnöke",
+      "emoji": "🏠",
+      "description": "A nappali ajtaját is bármikor megvédenéd festékes vödrökkel és üveggolyókkal!"
+    },
+    {
+      "id": "b7",
+      "title": "A Csendes Éj Énekes Pacsirtája",
+      "emoji": "🎤",
+      "description": "Ha nem is mindig pontos hangmagasságban, de hatalmas ünnepi szívvel énekelsz!"
+    },
+    {
+      "id": "b8",
+      "title": "A Forralt Bor Sommelier-je",
+      "emoji": "🍷",
+      "description": "Az első kortyból megmondod, elég fahéj és narancs került-e a bögrébe!"
+    },
+    {
+      "id": "b9",
+      "title": "A Csomagolópapír-Művész",
+      "emoji": "🎁",
+      "description": "Akár három méter celluxszal és nulla mérőszalaggal is tökéletes masnit hajtogatsz!"
+    },
+    {
+      "id": "b10",
+      "title": "A Legbátrabb Tippelő",
+      "emoji": "🎲",
+      "description": "Nem félsz megnyomni a gombot – néha pont a vakmerőség hozza az ajándékot!"
+    },
+    {
+      "id": "b11",
+      "title": "A Mézeskalács-Építész",
+      "emoji": "🍪",
+      "description": "Statikailag kérdéses, ízre viszont világbajnok mézeskalács-házak alkotója!"
+    },
+    {
+      "id": "b12",
+      "title": "A Karácsonyi Hangulatfelelős",
+      "emoji": "🎄",
+      "description": "Ahol megjelensz, ott öt percen belül mindenki mosolyog és nevet!"
+    },
+    {
+      "id": "b13",
+      "title": "A Puli-Fürgeségű Kvízbajnok",
+      "emoji": "🐕",
+      "description": "Akár egy fürge magyar terelőkutya, minden eltévedt választ helyes irányba terelsz!"
+    },
+    {
+      "id": "b14",
+      "title": "A Hamuba Sült Pogácsa Őrzője",
+      "emoji": "🥐",
+      "description": "Úgy indulnál világgá szerencsét próbálni, hogy mindenkinek jut egy falat!"
+    },
+    {
+      "id": "b15",
+      "title": "A Karácsonyi Csoda Nagykövete",
+      "emoji": "⭐",
+      "description": "Emlékeztet minket arra, hogy a legjobb ajándék úgyis az együtt töltött este!"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karácsonyi Nagy Kvíz — Műsorvezető Képernyő</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/host.css" />
+</head>
+<body data-phase="LOBBY">
+  <!-- Pure CSS falling snow backdrop -->
+  <div class="snow-layer" aria-hidden="true">
+    <div class="snow-far"></div>
+    <div class="snow-mid"></div>
+    <div class="snow-near"></div>
+  </div>
+
+  <!-- Pure CSS festive string lights border at very top -->
+  <div class="fairy-lights" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Persistent Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🎄</span>
+        <div class="brand-text">
+          <span class="brand-title" id="brand-title">Karácsonyi Nagy Kvíz</span>
+          <span class="brand-sub" id="brand-sub">Műsorvezető Képernyő</span>
+        </div>
+      </div>
+      <div class="mini-pin-pill" id="topbar-pin-pill" hidden>
+        <span class="pill-label">PIN:</span>
+        <strong id="topbar-pin-value">----</strong>
+      </div>
+    </div>
+
+    <div class="topbar-center">
+      <div class="prize-summary-pill" id="topbar-prize-pill">
+        <span aria-hidden="true">🎁</span>
+        <span id="topbar-prize-text">0 / 33 ajándék kiosztva</span>
+      </div>
+      <div class="conn-pill offline" id="conn-pill" hidden>
+        <span class="conn-dot"></span>
+        <span id="conn-text">Kapcsolódás…</span>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <button type="button" class="icon-btn" id="btn-mute" title="Hang ki/be (M)">
+        <span id="mute-icon" aria-hidden="true">🔊</span>
+        <span class="btn-label" id="mute-label">Hang be</span>
+      </button>
+      <button type="button" class="icon-btn" id="btn-fullscreen" title="Teljes képernyő (F)">
+        <span aria-hidden="true">⛶</span>
+        <span class="btn-label">TV mód</span>
+      </button>
+      <button type="button" class="icon-btn btn-danger-ghost" id="btn-open-reset" title="Játék alaphelyzetbe állítása">
+        <span aria-hidden="true">↻</span>
+        <span class="btn-label">Új játék</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main full-viewport stage -->
+  <main class="stage" id="stage">
+
+    <!-- ==================== 1. LOBBY ==================== -->
+    <section class="view view-lobby active" id="view-lobby" aria-label="Várakozó">
+      <div class="lobby-grid">
+        <!-- Left column: Join info (PIN + QR) & Config -->
+        <div class="lobby-left">
+          <div class="glass-card join-card">
+            <div class="join-card-top">
+              <div class="join-pin-block">
+                <span class="eyebrow">CSATLAKOZZ TELEFONON</span>
+                <div class="giant-pin" id="lobby-pin">----</div>
+                <a class="join-url-link" id="lobby-join-url" href="/play" target="_blank" rel="noopener noreferrer">
+                  Betöltés…
+                </a>
+                <p class="join-hint">Olvasd be a QR-kódot a telefonod kamerájával, vagy nyisd meg a fenti címet a Wi-Fi-n!</p>
+              </div>
+              <div class="qr-frame" id="lobby-qr-frame" title="QR-kód a csatlakozáshoz">
+                <div class="qr-placeholder">QR betöltése…</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Game Configuration Card -->
+          <div class="glass-card config-card">
+            <div class="card-header-row">
+              <h2 class="section-heading">⚙️ Játékbeállítások</h2>
+              <span class="avail-badge" id="lobby-avail-questions">40 kérdés elérhető</span>
+            </div>
+            <div class="config-grid">
+              <label class="field">
+                <span>Játékosok száma</span>
+                <input type="number" id="cfg-target-players" min="1" max="30" value="11" />
+              </label>
+              <label class="field">
+                <span>Ajándék / fő</span>
+                <input type="number" id="cfg-prizes-per-player" min="1" max="10" value="3" />
+              </label>
+              <label class="field">
+                <span>Kérdések száma</span>
+                <input type="number" id="cfg-question-count" min="1" max="40" value="33" />
+              </label>
+              <label class="field">
+                <span>Ajándékosztási mód</span>
+                <select id="cfg-prize-mode">
+                  <option value="smart">🌟 Okos (felzárkózó)</option>
+                  <option value="speed">⚡ Sebesség (leggyorsabb)</option>
+                </select>
+              </label>
+            </div>
+            <div class="config-footer-row">
+              <div class="target-math" id="lobby-target-math">
+                11 × 3 = <strong>33 garantált ajándék</strong>
+              </div>
+              <button type="button" class="btn btn-gold-outline btn-sm" id="btn-save-config">
+                Beállítások mentése
+              </button>
+            </div>
+            <div class="exports-row">
+              <span class="exports-label">Kahoot import letöltés:</span>
+              <a class="export-link" href="/exports/kahoot_import.xlsx" download>
+                📊 kahoot_import.xlsx
+              </a>
+              <a class="export-link" href="/exports/kahoot_import.csv" download>
+                📄 kahoot_import.csv
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column: Player slots + Quick Add + Start button -->
+        <div class="lobby-right">
+          <div class="glass-card players-card">
+            <div class="card-header-row">
+              <h2 class="section-heading">🎅 Játékosok</h2>
+              <div class="player-count-badge" id="lobby-player-count">0 / 11 csatlakozva</div>
+            </div>
+
+            <div class="player-slots-grid" id="lobby-players-grid">
+              <!-- Rendered dynamically -->
+            </div>
+
+            <div class="add-player-bar">
+              <form class="add-player-form" id="form-add-player">
+                <input
+                  type="text"
+                  id="input-player-name"
+                  placeholder="Név hozzáadása (TV / kézi mód)…"
+                  maxlength="24"
+                  autocomplete="off"
+                />
+                <button type="submit" class="btn btn-emerald" id="btn-add-player">
+                  + Hozzáad
+                </button>
+              </form>
+              <button type="button" class="btn btn-cranberry" id="btn-quick-fill">
+                ✨ 11 játékos gyors kitöltése
+              </button>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-start-giant" id="btn-start-game">
+            <span class="start-icon" aria-hidden="true">🎄</span>
+            <span>Játék Indítása!</span>
+          </button>
+          <p class="start-hint" id="lobby-start-hint">Legalább 1 játékos szükséges az induláshoz.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. QUESTION ==================== -->
+    <section class="view view-question" id="view-question" aria-label="Kérdés">
+      <div class="question-top-row">
+        <div class="q-meta-left">
+          <span class="act-badge" id="q-act-badge">1. Felvonás</span>
+          <span class="q-counter-pill" id="q-counter-pill">1 / 33. kérdés</span>
+          <span class="q-category-pill" id="q-category-pill">Hagyomány</span>
+        </div>
+        <div class="q-meta-right">
+          <span class="remaining-prize-pill" id="q-remaining-prizes">🎁 Még 33 / 33 ajándék</span>
+        </div>
+      </div>
+
+      <div class="question-hero">
+        <div class="timer-ring-wrap" id="q-timer-wrap" aria-label="Hátralévő idő">
+          <svg class="timer-ring" viewBox="0 0 120 120">
+            <circle class="timer-track" cx="60" cy="60" r="52"></circle>
+            <circle class="timer-progress" id="q-timer-circle" cx="60" cy="60" r="52"></circle>
+          </svg>
+          <div class="timer-number" id="q-timer-number">20</div>
+        </div>
+
+        <div class="question-card glass-card">
+          <div class="q-emoji" id="q-emoji" aria-hidden="true">🎄</div>
+          <h1 class="q-text" id="q-text">Kérdés betöltése…</h1>
+        </div>
+
+        <div class="answer-counter-card">
+          <div class="answer-count-num" id="q-answered-count">0 / 0</div>
+          <div class="answer-count-label">válasz</div>
+          <div class="answer-progress-bar">
+            <div class="answer-progress-fill" id="q-answer-progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="options-grid" id="q-options-grid">
+        <!-- 4 Kahoot shape option cards -->
+      </div>
+
+      <!-- Docked collapsible Manual Answer Drawer (never overlaps options) -->
+      <div class="manual-drawer" id="manual-drawer" hidden>
+        <button type="button" class="manual-drawer-toggle" id="btn-toggle-manual" aria-expanded="false">
+          <span id="manual-drawer-title">✍️ Kézi válaszadás (TV mód)</span>
+          <span class="manual-pending-badge" id="manual-pending-badge">0 várakozik</span>
+          <span class="drawer-chevron" id="manual-chevron">▾</span>
+        </button>
+        <div class="manual-drawer-body" id="manual-drawer-body" hidden>
+          <div class="manual-player-grid" id="manual-player-grid"></div>
+        </div>
+      </div>
+
+      <div class="phase-actions-bar">
+        <button type="button" class="btn btn-cranberry-outline" id="btn-finish-early-q">
+          🎁 Korai lezárás &amp; Ajándékosztás
+        </button>
+        <button type="button" class="btn btn-gold" id="btn-reveal-answer">
+          Mutasd a választ ↵
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 3. REVEAL ==================== -->
+    <section class="view view-reveal" id="view-reveal" aria-label="Megoldás">
+      <div class="reveal-header">
+        <div class="q-meta-left">
+          <span class="act-badge" id="rev-act-badge">1. Felvonás</span>
+          <span class="q-counter-pill" id="rev-counter-pill">1 / 33. kérdés</span>
+        </div>
+        <h2 class="reveal-question-text" id="rev-question-text">Kérdés…</h2>
+      </div>
+
+      <div class="reveal-main-grid">
+        <!-- Left: Distribution chart + compact options -->
+        <div class="reveal-left">
+          <div class="glass-card chart-card">
+            <div class="dist-chart" id="rev-dist-chart">
+              <!-- 4 animated vertical bars -->
+            </div>
+          </div>
+
+          <div class="reveal-options-strip" id="rev-options-strip">
+            <!-- 4 compact option chips, correct glows emerald/gold -->
+          </div>
+
+          <div class="funfact-box" id="rev-funfact-box">
+            <span class="funfact-icon" aria-hidden="true">💡</span>
+            <div>
+              <strong>Karácsonyi érdekesség:</strong>
+              <span id="rev-funfact-text">…</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Dramatic Golden Round Prize Spotlight -->
+        <div class="reveal-right">
+          <div class="prize-spotlight-card" id="rev-prize-card">
+            <div class="spotlight-crown" aria-hidden="true">✨🎁✨</div>
+            <div class="spotlight-kicker" id="rev-prize-kicker">E KÖR AJÁNDÉKÁT NYERTE</div>
+            <div class="spotlight-winner">
+              <div class="spotlight-avatar" id="rev-winner-avatar">🎅</div>
+              <div class="spotlight-name" id="rev-winner-name">—</div>
+            </div>
+            <div class="spotlight-gifts" id="rev-winner-gifts">0 / 3 🎁</div>
+            <div class="spotlight-reason" id="rev-prize-reason">—</div>
+
+            <!-- Discrete reassign control -->
+            <div class="reassign-box" id="rev-reassign-box">
+              <label class="reassign-label" for="select-reassign-player">🔄 Ajándék átadása / Újrasorsolás</label>
+              <div class="reassign-controls">
+                <select id="select-reassign-player">
+                  <option value="">🎲 Véletlen újrasorsolás</option>
+                </select>
+                <button type="button" class="btn btn-sm btn-reassign" id="btn-reassign-prize">
+                  Átadás
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-gold btn-next-big" id="btn-reveal-next">
+            Következő: Ranglista →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. LEADERBOARD ==================== -->
+    <section class="view view-leaderboard" id="view-leaderboard" aria-label="Ranglista">
+      <div class="lb-header">
+        <div>
+          <span class="eyebrow" id="lb-eyebrow">ÖSSZESÍTETT ÁLLÁS</span>
+          <h1 class="phase-title">🏆 Ranglista &amp; Ajándék-egyenleg</h1>
+        </div>
+        <div class="lb-balance-pill" id="lb-balance-pill">
+          🎁 0 / 33 ajándék kiosztva • 0 / 11 fő kész
+        </div>
+      </div>
+
+      <div class="leaderboard-board glass-card" id="lb-board">
+        <!-- Sorted rows rendered dynamically -->
+      </div>
+
+      <div class="phase-actions-bar">
+        <button type="button" class="btn btn-cranberry-outline" id="btn-finish-early-lb">
+          🎁 Korai lezárás &amp; Ajándékosztás
+        </button>
+        <button type="button" class="btn btn-gold btn-next-big-inline" id="btn-lb-next">
+          Következő kérdés →
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CEREMONY ==================== -->
+    <section class="view view-ceremony" id="view-ceremony" aria-label="Különdíj átadó">
+      <div class="ceremony-wrap">
+        <div class="ceremony-header">
+          <span class="eyebrow">AJÁNDÉKOK KIEGYENLÍTÉSE</span>
+          <h1 class="phase-title">🎅 Ünnepi Különdíj-átadó</h1>
+          <div class="ceremony-remaining-pill" id="cer-remaining-pill">
+            Még 0 ajándék hátra
+          </div>
+        </div>
+
+        <div class="ceremony-grid">
+          <div class="ceremony-spotlight" id="cer-spotlight">
+            <div class="ceremony-emoji" id="cer-emoji" aria-hidden="true">🏅</div>
+            <div class="ceremony-award-title" id="cer-title">Különdíj betöltése…</div>
+            <p class="ceremony-award-desc" id="cer-desc"></p>
+            <div class="ceremony-winner-banner">
+              <span class="cer-winner-avatar" id="cer-winner-avatar">🎁</span>
+              <span class="cer-winner-name" id="cer-winner-name">—</span>
+              <span class="cer-winner-gifts" id="cer-winner-gifts">0 / 3 🎁</span>
+            </div>
+          </div>
+
+          <div class="ceremony-side glass-card">
+            <h3 class="section-heading">🎁 Ajándék-állapot játékosonként</h3>
+            <div class="ceremony-progress-list" id="cer-progress-list"></div>
+          </div>
+        </div>
+
+        <div class="phase-actions-bar ceremony-actions">
+          <button type="button" class="btn btn-gold btn-next-big-inline" id="btn-cer-next">
+            Következő különdíj →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. PODIUM ==================== -->
+    <section class="view view-podium" id="view-podium" aria-label="Eredményhirdetés">
+      <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+      <div class="podium-header">
+        <span class="eyebrow">BOLDOG KARÁCSONYT! 🎄</span>
+        <h1 class="phase-title podium-title">🏆 Végső Dobogó &amp; Ajándék-igazolás</h1>
+      </div>
+
+      <div class="podium-layout">
+        <!-- Top 3 Points Champions Pillars -->
+        <div class="podium-stage" id="podium-stage">
+          <!-- Rendered dynamically in 2nd, 1st, 3rd visual order -->
+        </div>
+
+        <!-- Full 11-player Gift Verification Grid -->
+        <div class="glass-card gift-verify-card">
+          <div class="card-header-row">
+            <h2 class="section-heading">🎁 Garantált ajándék-ellenőrzés</h2>
+            <span class="verify-all-badge" id="podium-verify-badge">33 / 33 KÉSZ!</span>
+          </div>
+          <div class="gift-verify-grid" id="podium-verify-grid">
+            <!-- Every player with avatar, name, points, and X/3 🎁 badge -->
+          </div>
+        </div>
+      </div>
+
+      <div class="phase-actions-bar podium-actions">
+        <button type="button" class="btn btn-emerald" id="btn-podium-new-keep">
+          🔄 Új játék (játékosok megtartása)
+        </button>
+        <button type="button" class="btn btn-cranberry" id="btn-podium-new-clear">
+          ✨ Teljesen új játék (üres váró)
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- In-page Reset Confirmation Modal -->
+  <div class="modal-backdrop" id="reset-modal" hidden>
+    <div class="modal-card glass-card" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title">
+      <h2 id="reset-modal-title">🔄 Új játék indítása?</h2>
+      <p>Válaszd ki, hogy megtartod-e a jelenlegi játékoslistát a következő körre.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-emerald" id="modal-reset-keep">
+          Játékosok megtartása
+        </button>
+        <button type="button" class="btn btn-cranberry" id="modal-reset-clear">
+          Lista törlése &amp; új PIN
+        </button>
+        <button type="button" class="btn btn-ghost" id="modal-reset-cancel">
+          Mégse
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notifications -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="/audio.js"></script>
+  <script src="/host.js"></script>
+</body>
+</html>

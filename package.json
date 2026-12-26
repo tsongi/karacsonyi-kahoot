@@ -1,0 +1,13 @@
+{
+  "name": "karacsonyi-kahoot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Karácsonyi Nagy Kvíz — zero-dependency Node.js HTTP + SSE real-time Kahoot server & guaranteed 11×3=33 prize engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
